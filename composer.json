@@ -1,5 +1,6 @@
 {
     "name": "randika-srimal/queue-manager",
+    "version": "1.0.0",
     "description": "A Laravel package to manage multiple queue workers similar to Horizon, with memory monitoring and graceful shutdown",
     "type": "library",
     "license": "MIT",
